@@ -1,0 +1,6 @@
+{
+  "name": "MCP Hub",
+  "description": "Android client & explorer for punkpeye/awesome-mcp-servers with live GitHub sync, offline Room cache, repo inspector, and MCP JSON config builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
